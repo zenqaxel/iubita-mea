@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Pentru Iubita Mea</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page2">
+    <div class="top-bar">
+        <nav>
+            <button type="button" data-target="section-love-letter">❤ Love Letter</button>
+            <button type="button" data-target="section-music">🎵 Music</button>
+            <button type="button" data-target="section-notes">📝 Notes</button>
+            <button type="button" data-target="section-gallery">🌹 Gallery</button>
+        </nav>
+    </div>
+
+    <main class="page2-card">
+        <section class="page2-section active" id="section-love-letter">
+            <div class="page2-header">
+                <div class="page2-title">Iubirea mea</div>
+            </div>
+
+            <div class="page2-line"></div>
+
+            <div class="letter-wrap closed" id="letterWrap">
+                <div class="letter-top">
+                    <div>
+                        <div class="letter-header-line">Scrisoare pentru tine</div>
+                    </div>
+                    <div class="letter-hint"><span class="hint-icon">👇</span> Click to open</div>
+                </div>
+                <div class="letter-inner">
+                    <div class="letter-sheet">
+                        <p>Dragostea mea,</p>
+                        <p>Astăzi este o zi specială, pentru că este ziua în care a venit pe lume cea mai minunată persoană din viața mea… tu. Vreau să știi că nu există cuvinte suficiente ca să descriu cât de mult însemni pentru mine și cât de recunoscător sunt că te am.</p>
+                        <p>Îți doresc din toată inima să fii fericită, să zâmbești în fiecare zi și să ai parte de tot ce este mai frumos pe lumea asta. Meriți iubire, liniște, succes și toate visele tale să devină realitate. Iar eu promit că voi fi lângă tine la fiecare pas, să te susțin, să te încurajez și să te iubesc din ce în ce mai mult.</p>
+                        <p>Te iubesc mai mult decât pot spune în cuvinte. Îmi faci zilele mai frumoase, îmi dai motive să zâmbesc și îmi umpli viața cu fericire. Ești cea mai importantă persoană pentru mine și nu aș schimba nimic la tine.</p>
+                        <p>Sper ca această zi să fie plină de surprize frumoase, râsete și momente care să-ți rămână în suflet. Și nu uita niciodată: pentru mine, ești perfectă exact așa cum ești.</p>
+                        <p>La mulți ani, iubita mea! 🎂💖 <br>Te iubesc enorm!<br>Al tău ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page2-section" id="section-music">
+            <div class="music-room">
+                <div class="music-room-title">Muzica</div>
+                <div class="music-room-subtitle">Melodii care îmi amintesc de tine</div>
+                <button type="button" class="music-disc" id="musicToggle" aria-label="Play music">
+                    <span class="music-disc-center">♫</span>
+                </button>
+                <div class="music-status" id="musicStatus">Lista noastră de redare vă așteaptă.</div>
+                <div class="music-playlist" id="musicPlaylist">
+                    <button type="button" class="music-track active" data-track="0">
+                        <span class="music-track-icon">♫</span>
+                        <span class="music-track-text">
+                            <span class="music-track-title">Ce te-ai face tu</span>
+                            <span class="music-track-artist">rares</span>
+                        </span>
+                    </button>
+                    <button type="button" class="music-track" data-track="1">
+                        <span class="music-track-icon">♫</span>
+                        <span class="music-track-text">
+                            <span class="music-track-title">Here With Me</span>
+                            <span class="music-track-artist">d4vd</span>
+                        </span>
+                    </button>
+                    <button type="button" class="music-track" data-track="2">
+                        <span class="music-track-icon">♫</span>
+                        <span class="music-track-text">
+                            <span class="music-track-title">Until I Found You</span>
+                            <span class="music-track-artist">Stephen Sanchez</span>
+                        </span>
+                    </button>
+                </div>
+                <audio id="loveSong" preload="auto" src="mp3/rares - Ce te-ai face tu.mp3"></audio>
+            </div>
+        </section>
+
+        <section class="page2-section" id="section-notes">
+            <div class="notes-title">Cateva mementouri</div>
+            <div class="notes-list">
+                <div class="note-item" id="note-1"></div>
+                <div class="note-item" id="note-2"></div>
+                <div class="note-item" id="note-3"></div>
+                <div class="note-item" id="note-4"></div>
+            </div>
+        </section>
+
+        <section class="page2-section" id="section-gallery">
+            <div class="gallery-title">Amintirile noastre📸</div>
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <div class="gallery-photo-frame">
+                        <img class="gallery-photo" id="gallery-photo-1" src="https://placehold.co/400x420/f7c8d6/8a4d63?text=Poza+1" alt="Amintire 1">
+                    </div>
+
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-photo-frame">
+                        <img class="gallery-photo" id="gallery-photo-2" src="https://placehold.co/400x420/f9d7df/8a4d63?text=Poza+2" alt="Amintire 2">
+                    </div>
+                    
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-photo-frame">
+                        <img class="gallery-photo" id="gallery-photo-3" src="https://placehold.co/400x420/f6d2dd/8a4d63?text=Poza+3" alt="Amintire 3">
+                    </div>
+                   
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-photo-frame">
+                        <img class="gallery-photo" id="gallery-photo-4" src="https://placehold.co/400x420/f3c8d4/8a4d63?text=Poza+4" alt="Amintire 4">
+                    </div>
+                    
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-photo-frame">
+                        <img class="gallery-photo" id="gallery-photo-5" src="https://placehold.co/400x420/f7d8df/8a4d63?text=Poza+5" alt="Amintire 5">
+                    </div>
+                  
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-photo-frame">
+                        <img class="gallery-photo" id="gallery-photo-6" src="https://placehold.co/400x420/f4d0da/8a4d63?text=Poza+6" alt="Amintire 6">
+                    </div>
+                  
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
